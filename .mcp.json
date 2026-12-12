@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tudo": {
+      "type": "http",
+      "url": "https://api.incubator.blynkai.app/v1/todo/mcp"
+    }
+  }
+}
