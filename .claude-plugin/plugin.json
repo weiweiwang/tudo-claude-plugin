@@ -13,9 +13,9 @@
   "supportUrl": "https://tudo.blynkai.app/support/",
   "icon": ".claude-plugin/icon.png",
   "classification": {
-    "topics": [
-      "tickets-tasks"
+    "object_acted_on": [
+      "Tickets & tasks"
     ],
-    "departments": []
+    "work_department": "none"
   }
 }
