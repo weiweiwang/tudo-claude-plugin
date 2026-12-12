@@ -1,7 +1,7 @@
 {
   "name": "tudo-task-manager",
-  "version": "1.0.0",
-  "description": "Connect Tudo for iPhone to Claude to find saved tasks, read their details, create tasks, update task fields, and mark tasks complete. Keep work discussed in Claude on the same task list you review on your iPhone.\n\nTry asking\n• Find my unfinished tasks about the client demo.\n• Create a task called Prepare the project meeting agenda, with a note to collect team updates.\n• Mark the task we selected complete.",
+  "version": "1.0.1",
+  "description": "Manage your personal to-do list in Claude with Tudo for iPhone. Find saved tasks, read notes, create and update tasks, and mark them complete.",
   "author": {
     "name": "Alexander Carter",
     "email": "support@blynkai.app",
@@ -11,5 +11,11 @@
   "displayName": "Tudo AI Task Manager",
   "privacyPolicyUrl": "https://tudo.blynkai.app/privacy/",
   "supportUrl": "https://tudo.blynkai.app/support/",
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "classification": {
+    "topics": [
+      "tickets-tasks"
+    ],
+    "departments": []
+  }
 }
