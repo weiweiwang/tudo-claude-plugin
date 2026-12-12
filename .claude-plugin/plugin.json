@@ -14,8 +14,7 @@
   "icon": ".claude-plugin/icon.png",
   "classification": {
     "object_acted_on": [
-      "Tickets & tasks"
-    ],
-    "work_department": "none"
+      "tickets-tasks"
+    ]
   }
 }
