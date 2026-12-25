@@ -1,11 +1,11 @@
 {
   "name": "tudo-task-manager",
-  "version": "1.0.2",
-  "description": "Manage your personal to-do list in Claude with Tudo for iPhone. Find saved tasks, read notes, create and update tasks, and mark them complete.",
+  "version": "1.0.3",
+  "description": "Connect your iPhone to-do list to Claude. Find saved tasks, read notes, create and update tasks, and mark them complete.",
   "author": {
-    "name": "Alexander Carter",
+    "name": "PENGJUN SU",
     "email": "support@blynkai.app",
-    "url": "https://blynkai.app/"
+    "url": "https://tudo.blynkai.app/"
   },
   "homepage": "https://tudo.blynkai.app/",
   "displayName": "Tudo AI Task Manager",
