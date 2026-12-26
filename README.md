@@ -1,4 +1,4 @@
-# Tudo - AI Task Manager
+# Tudo for Claude
 
 Connect Tudo for iPhone to Claude to find saved tasks, read task details and notes, create tasks from a work conversation, update selected fields, and mark tasks complete. Review the saved result in the same Tudo task list on your iPhone.
 
