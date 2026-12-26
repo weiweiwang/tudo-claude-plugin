@@ -1,4 +1,4 @@
-# Tudo AI Task Manager
+# Tudo - AI Task Manager
 
 ## Your iPhone tasks, in Claude
 
